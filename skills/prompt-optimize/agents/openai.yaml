@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Optimize"
+  short_description: "Improve prompts and select an AI configuration"
+  default_prompt: "Use $prompt-optimize to improve the following prompt and recommend its execution configuration."
